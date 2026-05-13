@@ -1,1 +1,12 @@
+name: ci-action
+runs:
+  using: composite
+  steps:
+    - name: build
+      run: echo "succefully build"
 
+    - name: sonar-check
+      run: echo "succefully sonar checked"
+
+    - name: Artifact-deploy
+      run: echo "succefully artifact deploy"
