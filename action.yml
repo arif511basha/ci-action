@@ -4,9 +4,12 @@ runs:
   steps:
     - name: build
       run: echo "succefully build"
-
+      shell: bash
+      
     - name: sonar-check
       run: echo "succefully sonar checked"
-
+      shell: bash
+      
     - name: Artifact-deploy
       run: echo "succefully artifact deploy"
+      shell: bash
